@@ -4,5 +4,6 @@
   * [[Creating Mods|Creating-Mods]]
 * [[Vanilla API|VanillaApi]]
 * [[modApi|modApi]]
-  * [[Pause Menu Screen|PauseMenuScreen]]
-  * [[Monster|Monster]]
+  * [[Log|modLog]]
+  * [[Pause Menu Screen|modPauseMenuScreen]]
+  * [[Monster|modMonster]]
