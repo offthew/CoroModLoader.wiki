@@ -1,6 +1,6 @@
 # Table of Contents
 * Modding in Coromon
-  * [[Installing Mods|Installing-Mods]]
+  * [[Installing Mods and Mod Loader|InstallingModsPlusModLoader]]
   * [[Creating Mods|Creating-Mods]]
 * [[Vanilla API|VanillaApi]]
 * [[modApi|modApi]]
